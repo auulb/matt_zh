@@ -1,0 +1,5 @@
+interface:
+  display_name: "生成规格文档 (To Spec)"
+  short_description: "将当前对话综合整理为 Spec 并发布到 issue tracker"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "深度追问 (Grilling)"
+  short_description: "分轮次追问压力测试方案、决策与想法的盲区"
+policy:
+  allow_implicit_invocation: false

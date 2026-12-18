@@ -1,0 +1,5 @@
+interface:
+  display_name: "TS 深度模块配置 (Setup TS Deep Modules)"
+  short_description: "在 TypeScript 仓库中通过 dependency-cruiser 强制约束深度模块边界"
+policy:
+  allow_implicit_invocation: false

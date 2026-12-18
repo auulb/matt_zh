@@ -1,0 +1,5 @@
+interface:
+  display_name: "撰写 PR 正文 (PR)"
+  short_description: "撰写清晰规范、易于快速评审的 PR 正文"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "决策转问卷 (To Questionnaire)"
+  short_description: "将无法独立拍板的问题整理成结构化问卷发给他人填写"
+policy:
+  allow_implicit_invocation: false

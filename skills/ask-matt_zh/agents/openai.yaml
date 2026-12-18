@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ask Matt 中文路由"
+  short_description: "根据场景推荐最合适的技能或工作流"
+policy:
+  allow_implicit_invocation: false

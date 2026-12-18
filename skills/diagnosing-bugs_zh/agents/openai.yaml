@@ -1,0 +1,5 @@
+interface:
+  display_name: "疑难 Bug 诊断 (Diagnosing Bugs)"
+  short_description: "系统化排查疑难 Bug 与性能回退的六阶段循环"
+policy:
+  allow_implicit_invocation: false

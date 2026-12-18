@@ -1,0 +1,5 @@
+interface:
+  display_name: "为 Agent 撰写文档 (Writing for Agents)"
+  short_description: "撰写面向 Agent 的 Skill、AGENTS.md 与参考文档指南"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Claude Code Git 安全护栏"
+  short_description: "拦截危险的 git 命令"
+policy:
+  allow_implicit_invocation: false

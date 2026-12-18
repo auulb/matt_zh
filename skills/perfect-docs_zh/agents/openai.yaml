@@ -1,0 +1,5 @@
+interface:
+  display_name: "理想文档站标准 (Perfect Docs)"
+  short_description: "定义开源库文档站的理想目标状态与自动化校验标准"
+policy:
+  allow_implicit_invocation: false

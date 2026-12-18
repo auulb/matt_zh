@@ -1,0 +1,5 @@
+interface:
+  display_name: "追问并沉淀文档 (Grill with Docs)"
+  short_description: "深度追问打磨设计，并同步沉淀 ADR 与术语表"
+policy:
+  allow_implicit_invocation: false

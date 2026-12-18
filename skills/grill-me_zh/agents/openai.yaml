@@ -1,0 +1,5 @@
+interface:
+  display_name: "深度拷问 (Grill Me)"
+  short_description: "通过高强度追问式访谈打磨你的方案或设计"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "迁移至 Shoehorn"
+  short_description: "用 shoehorn 替换测试中的类型断言"
+policy:
+  allow_implicit_invocation: false

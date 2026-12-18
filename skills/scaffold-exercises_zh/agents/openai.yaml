@@ -1,0 +1,5 @@
+interface:
+  display_name: "课程练习脚手架"
+  short_description: "生成可通过 Lint 检查的课程练习目录"
+policy:
+  allow_implicit_invocation: false

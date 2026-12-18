@@ -1,0 +1,5 @@
+interface:
+  display_name: "功能实现 (Implement)"
+  short_description: "按 Spec 或工单实现功能并完成 TDD 与审查"
+policy:
+  allow_implicit_invocation: false

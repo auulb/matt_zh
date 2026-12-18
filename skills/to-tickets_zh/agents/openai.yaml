@@ -1,0 +1,5 @@
+interface:
+  display_name: "拆解工单 (To Tickets)"
+  short_description: "将计划或 Spec 拆解为带阻塞关系的曳光弹式工单"
+policy:
+  allow_implicit_invocation: false

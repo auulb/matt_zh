@@ -1,0 +1,5 @@
+interface:
+  display_name: "会话复盘总结 (Retro)"
+  short_description: "对编程会话进行复盘并提出 Agent 环境改进建议"
+policy:
+  allow_implicit_invocation: false

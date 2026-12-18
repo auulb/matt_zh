@@ -1,0 +1,5 @@
+interface:
+  display_name: "问题分诊 (Triage)"
+  short_description: "按分诊状态机推进 Issue 与外部 PR 的分类、验证与简报编写"
+policy:
+  allow_implicit_invocation: false

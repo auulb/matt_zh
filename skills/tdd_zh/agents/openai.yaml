@@ -1,0 +1,5 @@
+interface:
+  display_name: "TDD 测试驱动开发"
+  short_description: "以红-绿-重构循环进行测试驱动开发与集成测试"
+policy:
+  allow_implicit_invocation: false

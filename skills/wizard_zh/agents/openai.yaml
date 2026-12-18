@@ -1,0 +1,5 @@
+interface:
+  display_name: "交互式配置向导 (Wizard)"
+  short_description: "生成引导人类分步完成人工操作的交互式 Bash 向导"
+policy:
+  allow_implicit_invocation: false

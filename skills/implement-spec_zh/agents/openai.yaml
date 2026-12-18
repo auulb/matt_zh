@@ -1,0 +1,5 @@
+interface:
+  display_name: "规格落地实现 (Implement Spec)"
+  short_description: "将 /to-spec_zh 与 /to-tickets_zh 的产出落地为代码实现"
+policy:
+  allow_implicit_invocation: false

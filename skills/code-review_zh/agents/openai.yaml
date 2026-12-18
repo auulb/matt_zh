@@ -1,0 +1,5 @@
+interface:
+  display_name: "双维度代码审查 (Code Review)"
+  short_description: "从代码规范与需求规格双维度并行评审变更"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "一手资料调研 (Research)"
+  short_description: "基于高可信度一手资料调研并沉淀为 Markdown 文档"
+policy:
+  allow_implicit_invocation: false

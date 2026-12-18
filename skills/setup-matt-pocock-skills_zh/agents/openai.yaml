@@ -1,0 +1,5 @@
+interface:
+  display_name: "初始化 Matt 工程技能 (Setup)"
+  short_description: "为当前仓库配置 issue tracker、分诊标签与领域文档结构"
+policy:
+  allow_implicit_invocation: false

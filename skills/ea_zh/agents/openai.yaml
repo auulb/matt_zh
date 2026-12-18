@@ -1,0 +1,5 @@
+interface:
+  display_name: "行政助理 (EA)"
+  short_description: "个人行政助理：自动委派任务、用 Wiki 沉淀记忆、免手动管理上下文"
+policy:
+  allow_implicit_invocation: false

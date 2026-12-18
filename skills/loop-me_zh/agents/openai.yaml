@@ -1,0 +1,5 @@
+interface:
+  display_name: "工作流追问设计 (Loop Me)"
+  short_description: "通过深度追问梳理你想构建的工作流规格（Spec）"
+policy:
+  allow_implicit_invocation: false

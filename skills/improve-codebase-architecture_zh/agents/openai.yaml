@@ -1,0 +1,5 @@
+interface:
+  display_name: "架构深度优化 (Improve Architecture)"
+  short_description: "扫描代码库深化机会并生成可视化报告与追问打磨"
+policy:
+  allow_implicit_invocation: false

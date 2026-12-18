@@ -1,0 +1,5 @@
+interface:
+  display_name: "Claude 后台交接 (Claude Handoff)"
+  short_description: "将当前对话交接给全新的后台 Agent 立即继续处理"
+policy:
+  allow_implicit_invocation: false

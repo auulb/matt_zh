@@ -1,0 +1,5 @@
+interface:
+  display_name: "节拍写作 (Writing Beats)"
+  short_description: "将原始素材编排为逐节推进的节拍（Beats）叙事流"
+policy:
+  allow_implicit_invocation: false

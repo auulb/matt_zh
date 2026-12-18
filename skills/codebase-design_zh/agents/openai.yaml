@@ -1,0 +1,5 @@
+interface:
+  display_name: "深度模块设计 (Codebase Design)"
+  short_description: "深度模块设计的共享词汇、接缝纪律与接口对比方法"
+policy:
+  allow_implicit_invocation: false

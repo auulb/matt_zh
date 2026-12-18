@@ -1,0 +1,5 @@
+interface:
+  display_name: "交互式教学 (Teach)"
+  short_description: "在引导式学习工作区中循序渐进地掌握新技能或概念"
+policy:
+  allow_implicit_invocation: false

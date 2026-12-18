@@ -1,0 +1,558 @@
+{
+  "upstreamRepo": "https://github.com/mattpocock/skills",
+  "upstreamBranch": "main",
+  "upstreamCommit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+  "upstreamCommitDate": "2026-12-17 09:23:43 +0000",
+  "upstreamVersion": "1.3.2",
+  "skillCount": 39,
+  "skills": [
+    {
+      "name": "ask-matt_zh",
+      "upstreamName": "ask-matt",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/ask-matt",
+      "localPath": "skills/ask-matt_zh",
+      "mdFiles": [
+        "PHASE-BOUNDARIES.md",
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 152
+    },
+    {
+      "name": "code-review_zh",
+      "upstreamName": "code-review",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/code-review",
+      "localPath": "skills/code-review_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 89
+    },
+    {
+      "name": "codebase-design_zh",
+      "upstreamName": "codebase-design",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/codebase-design",
+      "localPath": "skills/codebase-design_zh",
+      "mdFiles": [
+        "DEEPENING.md",
+        "DESIGN-IT-TWICE.md",
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 195
+    },
+    {
+      "name": "diagnosing-bugs_zh",
+      "upstreamName": "diagnosing-bugs",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/diagnosing-bugs",
+      "localPath": "skills/diagnosing-bugs_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [
+        "scripts/hitl-loop.template.sh"
+      ],
+      "mdLineCount": 138
+    },
+    {
+      "name": "domain-modeling_zh",
+      "upstreamName": "domain-modeling",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/domain-modeling",
+      "localPath": "skills/domain-modeling_zh",
+      "mdFiles": [
+        "ADR-FORMAT.md",
+        "GLOSSARY-FORMAT.md",
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 185
+    },
+    {
+      "name": "grill-with-docs_zh",
+      "upstreamName": "grill-with-docs",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/grill-with-docs",
+      "localPath": "skills/grill-with-docs_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 7
+    },
+    {
+      "name": "implement_zh",
+      "upstreamName": "implement",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/implement",
+      "localPath": "skills/implement_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 17
+    },
+    {
+      "name": "implement-spec_zh",
+      "upstreamName": "implement-spec",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/implement-spec",
+      "localPath": "skills/implement-spec_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 42
+    },
+    {
+      "name": "improve-codebase-architecture_zh",
+      "upstreamName": "improve-codebase-architecture",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/improve-codebase-architecture",
+      "localPath": "skills/improve-codebase-architecture_zh",
+      "mdFiles": [
+        "HTML-REPORT.md",
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 194
+    },
+    {
+      "name": "pr_zh",
+      "upstreamName": "pr",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/pr",
+      "localPath": "skills/pr_zh",
+      "mdFiles": [
+        "CREDITS.md",
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 173
+    },
+    {
+      "name": "prototype_zh",
+      "upstreamName": "prototype",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/prototype",
+      "localPath": "skills/prototype_zh",
+      "mdFiles": [
+        "LOGIC.md",
+        "SKILL.md",
+        "UI.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 205
+    },
+    {
+      "name": "research_zh",
+      "upstreamName": "research",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/research",
+      "localPath": "skills/research_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 12
+    },
+    {
+      "name": "retro_zh",
+      "upstreamName": "retro",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/retro",
+      "localPath": "skills/retro_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 44
+    },
+    {
+      "name": "setup-matt-pocock-skills_zh",
+      "upstreamName": "setup-matt-pocock-skills",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/setup-matt-pocock-skills",
+      "localPath": "skills/setup-matt-pocock-skills_zh",
+      "mdFiles": [
+        "SKILL.md",
+        "domain.md",
+        "issue-tracker-github.md",
+        "issue-tracker-gitlab.md",
+        "issue-tracker-local.md",
+        "triage-labels.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 314
+    },
+    {
+      "name": "tdd_zh",
+      "upstreamName": "tdd",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/tdd",
+      "localPath": "skills/tdd_zh",
+      "mdFiles": [
+        "SKILL.md",
+        "mocking.md",
+        "tests.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 175
+    },
+    {
+      "name": "to-spec_zh",
+      "upstreamName": "to-spec",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/to-spec",
+      "localPath": "skills/to-spec_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 75
+    },
+    {
+      "name": "to-tickets_zh",
+      "upstreamName": "to-tickets",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/to-tickets",
+      "localPath": "skills/to-tickets_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 105
+    },
+    {
+      "name": "triage_zh",
+      "upstreamName": "triage",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/triage",
+      "localPath": "skills/triage_zh",
+      "mdFiles": [
+        "AGENT-BRIEF.md",
+        "OUT-OF-SCOPE.md",
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 424
+    },
+    {
+      "name": "wayfinder_zh",
+      "upstreamName": "wayfinder",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/wayfinder",
+      "localPath": "skills/wayfinder_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 128
+    },
+    {
+      "name": "wizard_zh",
+      "upstreamName": "wizard",
+      "bucket": "engineering",
+      "upstreamPath": "skills/engineering/wizard",
+      "localPath": "skills/wizard_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [
+        "template.sh"
+      ],
+      "mdLineCount": 44
+    },
+    {
+      "name": "grill-me_zh",
+      "upstreamName": "grill-me",
+      "bucket": "productivity",
+      "upstreamPath": "skills/productivity/grill-me",
+      "localPath": "skills/grill-me_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 7
+    },
+    {
+      "name": "grilling_zh",
+      "upstreamName": "grilling",
+      "bucket": "productivity",
+      "upstreamPath": "skills/productivity/grilling",
+      "localPath": "skills/grilling_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 30
+    },
+    {
+      "name": "handoff_zh",
+      "upstreamName": "handoff",
+      "bucket": "productivity",
+      "upstreamPath": "skills/productivity/handoff",
+      "localPath": "skills/handoff_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 18
+    },
+    {
+      "name": "teach_zh",
+      "upstreamName": "teach",
+      "bucket": "productivity",
+      "upstreamPath": "skills/productivity/teach",
+      "localPath": "skills/teach_zh",
+      "mdFiles": [
+        "LEARNING-RECORD-FORMAT.md",
+        "MISSION-FORMAT.md",
+        "RESOURCES-FORMAT.md",
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 250
+    },
+    {
+      "name": "to-questionnaire_zh",
+      "upstreamName": "to-questionnaire",
+      "bucket": "productivity",
+      "upstreamPath": "skills/productivity/to-questionnaire",
+      "localPath": "skills/to-questionnaire_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 54
+    },
+    {
+      "name": "wait-what_zh",
+      "upstreamName": "wait-what",
+      "bucket": "productivity",
+      "upstreamPath": "skills/productivity/wait-what",
+      "localPath": "skills/wait-what_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 7
+    },
+    {
+      "name": "writing-for-agents_zh",
+      "upstreamName": "writing-for-agents",
+      "bucket": "productivity",
+      "upstreamPath": "skills/productivity/writing-for-agents",
+      "localPath": "skills/writing-for-agents_zh",
+      "mdFiles": [
+        "SKILL-MECHANICS.md",
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 103
+    },
+    {
+      "name": "claude-handoff_zh",
+      "upstreamName": "claude-handoff",
+      "bucket": "in-progress",
+      "upstreamPath": "skills/in-progress/claude-handoff",
+      "localPath": "skills/claude-handoff_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 18
+    },
+    {
+      "name": "ea_zh",
+      "upstreamName": "ea",
+      "bucket": "in-progress",
+      "upstreamPath": "skills/in-progress/ea",
+      "localPath": "skills/ea_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 55
+    },
+    {
+      "name": "loop-me_zh",
+      "upstreamName": "loop-me",
+      "bucket": "in-progress",
+      "upstreamPath": "skills/in-progress/loop-me",
+      "localPath": "skills/loop-me_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 32
+    },
+    {
+      "name": "perfect-docs_zh",
+      "upstreamName": "perfect-docs",
+      "bucket": "in-progress",
+      "upstreamPath": "skills/in-progress/perfect-docs",
+      "localPath": "skills/perfect-docs_zh",
+      "mdFiles": [
+        "SKILL.md",
+        "examples.md",
+        "guides.md",
+        "learn.md",
+        "links.md",
+        "reference.md",
+        "style.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 204
+    },
+    {
+      "name": "setup-ts-deep-modules_zh",
+      "upstreamName": "setup-ts-deep-modules",
+      "bucket": "in-progress",
+      "upstreamPath": "skills/in-progress/setup-ts-deep-modules",
+      "localPath": "skills/setup-ts-deep-modules_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [
+        "dependency-cruiser.config.cjs"
+      ],
+      "mdLineCount": 102
+    },
+    {
+      "name": "software-factory_zh",
+      "upstreamName": "software-factory",
+      "bucket": "in-progress",
+      "upstreamPath": "skills/in-progress/software-factory",
+      "localPath": "skills/software-factory_zh",
+      "mdFiles": [
+        "EXAMPLE-TASKS.md",
+        "GIT-HOSTS.md",
+        "OBSERVABILITY-PLATFORMS.md",
+        "RUNNERS.md",
+        "SKILL.md",
+        "TICKET-TRACKERS.md"
+      ],
+      "hasOpenaiYaml": false,
+      "verbatimFiles": [],
+      "mdLineCount": 516
+    },
+    {
+      "name": "writing-beats_zh",
+      "upstreamName": "writing-beats",
+      "bucket": "in-progress",
+      "upstreamPath": "skills/in-progress/writing-beats",
+      "localPath": "skills/writing-beats_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 67
+    },
+    {
+      "name": "writing-fragments_zh",
+      "upstreamName": "writing-fragments",
+      "bucket": "in-progress",
+      "upstreamPath": "skills/in-progress/writing-fragments",
+      "localPath": "skills/writing-fragments_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 79
+    },
+    {
+      "name": "writing-shape_zh",
+      "upstreamName": "writing-shape",
+      "bucket": "in-progress",
+      "upstreamPath": "skills/in-progress/writing-shape",
+      "localPath": "skills/writing-shape_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 79
+    },
+    {
+      "name": "git-guardrails-claude-code_zh",
+      "upstreamName": "git-guardrails-claude-code",
+      "bucket": "misc",
+      "upstreamPath": "skills/misc/git-guardrails-claude-code",
+      "localPath": "skills/git-guardrails-claude-code_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [
+        "scripts/block-dangerous-git.sh"
+      ],
+      "mdLineCount": 95
+    },
+    {
+      "name": "migrate-to-shoehorn_zh",
+      "upstreamName": "migrate-to-shoehorn",
+      "bucket": "misc",
+      "upstreamPath": "skills/misc/migrate-to-shoehorn",
+      "localPath": "skills/migrate-to-shoehorn_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 118
+    },
+    {
+      "name": "scaffold-exercises_zh",
+      "upstreamName": "scaffold-exercises",
+      "bucket": "misc",
+      "upstreamPath": "skills/misc/scaffold-exercises",
+      "localPath": "skills/scaffold-exercises_zh",
+      "mdFiles": [
+        "SKILL.md"
+      ],
+      "hasOpenaiYaml": true,
+      "verbatimFiles": [],
+      "mdLineCount": 106
+    }
+  ]
+}

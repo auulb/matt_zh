@@ -1,0 +1,5 @@
+interface:
+  display_name: "逐段塑形写作 (Writing Shape)"
+  short_description: "将原始写作素材逐段打磨成一篇结构完整的文章"
+policy:
+  allow_implicit_invocation: false

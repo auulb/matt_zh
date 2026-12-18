@@ -1,0 +1,5 @@
+interface:
+  display_name: "寻路规划地图 (Wayfinder)"
+  short_description: "将超大规模工作规划为 Issue Tracker 上的决策工单地图"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "灵感碎片挖掘 (Writing Fragments)"
+  short_description: "写作发散阶段：持续挖掘并沉淀原始写作灵感碎片"
+policy:
+  allow_implicit_invocation: false

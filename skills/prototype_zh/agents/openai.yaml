@@ -1,0 +1,5 @@
+interface:
+  display_name: "快速原型验证 (Prototype)"
+  short_description: "构建一次性逻辑或 UI 原型以验证设计问题"
+policy:
+  allow_implicit_invocation: false
